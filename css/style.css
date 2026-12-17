@@ -29,7 +29,7 @@ h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-heigh
 .btn.ghost{color:#fff;border-color:rgba(255,255,255,.7)}.btn.ghost:hover{background:rgba(255,255,255,.12)}.btn.sm{padding:9px 16px;font-size:14px}
 /* hero */
 .hero{min-height:min(100svh,780px);display:flex;align-items:center;padding:120px 0 150px;color:#fff;
-background:linear-gradient(90deg,rgba(11,31,74,.92),rgba(11,31,74,.45) 60%,rgba(11,31,74,.2)),linear-gradient(0deg,rgba(11,31,74,.7),transparent 40%),url(../images/hero-bg.jpg) center/cover no-repeat,linear-gradient(135deg,#0b1f4a,#2b5aa8);background-attachment:scroll}
+background:linear-gradient(90deg,rgba(11,31,74,.92),rgba(11,31,74,.45) 60%,rgba(11,31,74,.2)),linear-gradient(0deg,rgba(11,31,74,.7),transparent 40%),url(https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2200&q=90) center/cover no-repeat,linear-gradient(135deg,#0b1f4a,#2b5aa8);background-attachment:scroll}
 .hero-in{max-width:1160px}.hero .lead{max-width:520px;margin:20px 0 30px;font-size:clamp(16px,2.2vw,19px);opacity:.92}
 .bar{display:block;width:70px;height:3px;background:var(--gold);margin-bottom:22px;transform-origin:left;animation:grow 1s var(--e) .3s both}
 .hl{font-size:clamp(38px,7vw,68px);max-width:11em}.hl em{font-style:italic}
@@ -43,6 +43,14 @@ background:linear-gradient(90deg,rgba(11,31,74,.92),rgba(11,31,74,.45) 60%,rgba(
 .sec{padding:clamp(56px,9vw,100px) 0}.alt{background:var(--sand)}
 .sh{margin-bottom:34px;max-width:640px}.sh small{display:block;color:var(--brown);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-bottom:8px}
 .sh h2{font-size:clamp(28px,4.5vw,42px)}.sh p{color:var(--mut);margin-top:8px}
+.photo-kashmir{background-image:linear-gradient(0deg,rgba(8,16,40,.24),rgba(8,16,40,.06)),url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85");background-size:cover;background-position:center}
+.photo-ladakh{background-image:linear-gradient(0deg,rgba(8,16,40,.24),rgba(8,16,40,.06)),url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85");background-size:cover;background-position:center}
+.photo-andaman{background-image:linear-gradient(0deg,rgba(8,16,40,.24),rgba(8,16,40,.06)),url("https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1200&q=85");background-size:cover;background-position:center}
+.photo-goa{background-image:linear-gradient(0deg,rgba(8,16,40,.24),rgba(8,16,40,.06)),url("https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1200&q=85");background-size:cover;background-position:center}
+.photo-rajasthan{background-image:linear-gradient(0deg,rgba(8,16,40,.24),rgba(8,16,40,.06)),url("https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=1200&q=85");background-size:cover;background-position:center}
+.photo-kerala{background-image:linear-gradient(0deg,rgba(8,16,40,.24),rgba(8,16,40,.06)),url("https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1200&q=85");background-size:cover;background-position:center}
+.photo-himachal{background-image:linear-gradient(0deg,rgba(8,16,40,.24),rgba(8,16,40,.06)),url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=85");background-size:cover;background-position:center}
+.photo-varanasi{background-image:linear-gradient(0deg,rgba(8,16,40,.24),rgba(8,16,40,.06)),url("https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1200&q=85");background-size:cover;background-position:center}
 .ph{position:relative;background:linear-gradient(135deg,#2a4a86,#5d86c4 55%,#c9a46a);display:grid;place-items:center;color:rgba(255,255,255,.75);font-size:14px;overflow:hidden}
 .ph.tall{min-height:340px;border-radius:var(--r)}.ph.map{min-height:200px;border-radius:var(--r);margin-top:18px}
 .dgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.dgrid.big{grid-template-columns:repeat(4,1fr)}
@@ -100,3 +108,5 @@ background:linear-gradient(90deg,rgba(11,31,74,.92),rgba(11,31,74,.45) 60%,rgba(
 @media(max-width:600px){.dgrid,.dgrid.big{grid-template-columns:repeat(2,1fr);gap:10px}.dc-t b{font-size:17px}.sgrid{gap:10px}.sv{padding:18px 10px}.trust{padding:14px 6px}.trust>div{padding:6px 10px;gap:8px}.trust .ic{width:24px;height:24px}.trust b{font-size:13px}.trust small{display:none}.more{text-align:left}.btn{padding:12px 20px}.wa-fab{width:54px;height:54px}}
 @media(max-width:360px){.sgrid,.dgrid{grid-template-columns:1fr 1fr}.logo span{font-size:19px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.rv{opacity:1;transform:none}body{opacity:1}}
+
+.photo-himalaya{background-image:linear-gradient(0deg,rgba(8,16,40,.24),rgba(8,16,40,.06)),url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1400&q=85");background-size:cover;background-position:center}
